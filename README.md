@@ -20,7 +20,7 @@ Learn each technology step by step and build a real project using what I learn.
 Student Study Planner
 
 A website where students can manage subjects, study tasks, daily schedules, and deadlines.
-🧠 How I Want to Learn
+ 🧠 How I Want to Learn
 - Start from basics.
 - Use simple English.
 - Learn with examples.
